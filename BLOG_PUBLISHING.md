@@ -54,11 +54,12 @@ GSC 显示 work-class / observation-class ROV、ROV 机械手与工具、水下�
 
 | 计划日期 | slug（暂定） | 核心关键词 | 导向页面 | 发布前需要的资料 |
 |---|---|---|---|---|
-| 2026-12-08 | rov-manipulator-arm-selection | rov manipulator / 5 function manipulator | /equipment/rov-tools-accessories/、R-150 | 各 F-ARM 型号重量、水中重量、负载、接口 |
-| 2026-12-10 | light-work-class-rov-guide | light work class rov | R-150 | R-150 完整配置、可挂载工具清单 |
-| 2026-12-15 | r30-vs-r45-inspection-rov | R30 vs R45 inspection ROV | R-30、R-45 | 同一日期的两型配置表 |
-| 2026-12-17 | underwater-inspection-crawler-vs-rov | subsea crawler / underwater inspection crawler | A-30、A-400 | 爬行器附着方式、坡度和流速限制 |
-| 2026-12-22 | work-class-rov-cost | work class rov price / cost | R-400、R-2000 | 系统组成与报价区间（如无法公开则只写成本构成） |
+| 2026-12-10（已起草 draft） | light-work-class-rov-guide | light work class rov | R-150、R-400、工具页 | 核实 R-150 完整配置与可挂载工具清单后改 published |
+| 2026-12-12 | rov-manipulator-arm-selection | rov manipulator / 5 function manipulator | /equipment/rov-tools-accessories/、R-150 | 各 F-ARM 型号重量、水中重量、负载、接口 |
+| 2026-12-15 | rov-mooring-chain-inspection-guide | rov mooring inspection / rov mooring chain inspection | R-45、R-150 | 系泊链检测传感器、测厚/尺寸核验方式（2026-12 GSC 新增 131 曝光） |
+| 2026-12-17 | r30-vs-r45-inspection-rov | R30 vs R45 inspection ROV | R-30、R-45 | 同一日期的两型配置表 |
+| 2026-12-22 | underwater-inspection-crawler-vs-rov | subsea crawler / underwater inspection crawler | A-30、A-400 | 爬行器附着方式、坡度和流速限制 |
+| 2026-12-24 | work-class-rov-cost | work class rov price / cost | R-400、R-2000 | 系统组成与报价区间（如无法公开则只写成本构成） |
 | 2026-12-29 | hydraulic-rov-tools-guide | rov tooling / hydraulic rov tools | 工具配件页、R-400 | 各工具液压压力、流量、所需动力单元 |
 | 2027-01-05 | flooded-tunnel-inspection-report | tunnel inspection report | AD-400、隧洞案例 | 可公开的脱敏报告样例 |
 | 2027-01-07 | dredging-pump-pipeline-selection | dredging pump pipeline | AD-100 | 输送距离、扬程、粒径、泵曲线 |

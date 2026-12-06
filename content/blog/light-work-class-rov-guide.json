@@ -1,0 +1,82 @@
+{
+  "status": "draft",
+  "slug": "light-work-class-rov-guide",
+  "title": "Light Work-Class ROV Buyer’s Guide: Specs & Sizing",
+  "description": "When to choose a light work-class ROV (150–300 kg, ~20 kg payload) over an observation or full work-class system, with R-150 comparison and RFQ checks.",
+  "category_slug": "equipment-selection",
+  "primary_keyword": "light work class rov",
+  "related_keywords": [
+    "light work-class rov",
+    "light work class rov specifications",
+    "r-150 light work class rov",
+    "work class vs observation class rov"
+  ],
+  "answer": "A light work-class ROV bridges the gap between compact observation ROVs (15–50 kg) and heavy hydraulic work-class systems (500 kg to several tonnes). Typically weighing around 150–300 kg with 15–30 kg of payload and electric vector thrusters, it carries multi-sensor survey packages, sonar and light manipulators while deploying from smaller workboats or quayside cranes. Choose it when an observation ROV lacks payload or station-keeping thrust, but a full 500 kg+ work-class spread would add unnecessary vessel and crew cost.",
+  "image": "r-150.png",
+  "alt": "R-150 light work-class ROV with eight thrusters and modular sensor frame, manufacturer rendering",
+  "published_at": "2026-12-10",
+  "updated_at": "2026-12-10",
+  "sections": [
+    {
+      "id": "what-defines-light-work-class",
+      "title": "What defines a light work-class ROV",
+      "html": "<p>In industrial procurement, ROV classes are defined by what the vehicle can carry and hold steady in current, not just by marketing labels. An observation-class ROV (such as the <a href=\"/equipment/r-30-inspection-rov/\">R-30</a> at 21 kg or <a href=\"/equipment/r-45-inspection-rov/\">R-45</a> at 42 kg) is built for fast visual checks and light single-sensor setups. A full work-class ROV (such as the <a href=\"/equipment/r-400-work-class-rov/\">R-400</a> at 520 kg or <a href=\"/equipment/r-2000-heavy-work-class-rov/\">R-2000</a> at 2.2 t) handles deep water, heavy hydraulic intervention and open-sea currents, but requires a larger support vessel and launch system.</p><p>A light work-class ROV sits directly between them. Taking the <a href=\"/equipment/r-150-light-work-class-rov/\">R-150</a> as a concrete reference point from the manufacturer catalogue: vehicle weight is 195 ± 5 kg, depth rating is 500 m, payload capacity is 20 kg, and propulsion uses 8 thrusters (4 horizontal vector + 4 vertical) with four 1080p cameras (front, rear, left and right). That footprint allows simultaneous multi-sensor inspection and light intervention without mobilising a heavy work-class spread.</p>"
+    },
+    {
+      "id": "class-comparison-table",
+      "title": "Observation vs light work-class vs work-class comparison",
+      "html": "<p>Compare the complete field spread—vehicle, payload, tether management and launch gear—rather than looking at depth rating alone. The table below uses manufacturer catalogue figures for representative platforms in each tier.</p><div class=\"table-scroll\"><table><caption>Representative ROV class comparison (manufacturer catalogue figures)</caption><thead><tr><th>Parameter</th><th>Observation class (e.g. R-45)</th><th>Light work-class (e.g. R-150)</th><th>Work-class (e.g. R-400)</th></tr></thead><tbody><tr><th scope=\"row\">Vehicle weight</th><td>42 kg</td><td>195 ± 5 kg</td><td>520 ± 10 kg</td></tr><tr><th scope=\"row\">Depth rating</th><td>350 m</td><td>500 m</td><td>800 m</td></tr><tr><th scope=\"row\">Brochure payload</th><td>8 kg</td><td>20 kg</td><td>50 kg</td></tr><tr><th scope=\"row\">Thrusters</th><td>Compact inspection array</td><td>8 (4 horizontal vector + 4 vertical)</td><td>12 (8 horizontal vector + 4 vertical)</td></tr><tr><th scope=\"row\">Typical deployment</th><td>Two-person hand launch or light davit</td><td>Workboat crane, davit or small A-frame</td><td>Support vessel crane or A-frame LARS</td></tr><tr><th scope=\"row\">Best-fit tasks</th><td>Visual checks, single imaging sonar or light gripper</td><td>Multi-sensor surveys, sampling, light manipulators, hydraulic structures</td><td>Heavy tooling, offshore wind foundations, cable surveys in stronger current</td></tr></tbody></table></div><p>For a broader breakdown of all four ROV tiers including heavy work-class systems, see <a href=\"/blog/observation-class-vs-work-class-rov/\">Work-Class vs Observation-Class ROV</a>.</p>"
+    },
+    {
+      "id": "typical-applications",
+      "title": "Where a light work-class ROV is the right fit",
+      "html": "<p>Buyers typically step up to a light work-class platform when one or more of these site conditions pushes an observation ROV past its limit:</p><ul><li><strong>Multi-sensor inspection packages:</strong> carrying HD cameras, multibeam or imaging sonar, positioning beacons and auxiliary lighting at the same time while keeping trim margin. See <a href=\"/resources/rov-camera-vs-sonar/\">Camera vs sonar for underwater inspection</a>.</li><li><strong>Light intervention and sampling:</strong> operating a multi-function electric manipulator (such as 3- to 5-function arms in the <a href=\"/equipment/rov-tools-accessories/\">ROV tools &amp; accessories</a> range), collecting sediment or water samples, or recovering dropped objects. In early 2025, the manufacturer reported deploying an R-150 from a research vessel off Hainan for HD seabed inspection and vertical mineral sampling (manufacturer reference, not a PanPan Marine project).</li><li><strong>Hydraulic structures and coastal offshore work:</strong> inspecting dams, intakes, bridge piers, offshore wind monopiles or subsea pipelines where current and tether drag exceed what a 20–40 kg vehicle can hold steady against.</li></ul>"
+    },
+    {
+      "id": "deployment-and-system-scope",
+      "title": "Launch, recovery and complete-system requirements",
+      "html": "<p>The biggest procurement mistake when moving from observation class to light work-class is underestimating deck logistics. At roughly 200 kg in air, a light work-class ROV cannot be lifted by hand. Your quotation and site plan must cover:</p><ul><li><strong>Launch and recovery gear:</strong> a deck crane, davit or compact A-frame rated for the wet vehicle weight plus dynamic load in the splash zone. See <a href=\"/blog/rov-launch-and-recovery/\">ROV Launch &amp; Recovery (200–500 kg)</a>.</li><li><strong>Tether management and power:</strong> tether length, powered winch or TMS, and a stable surface power unit sized for both the vehicle and any installed tools.</li><li><strong>Tooling interfaces and reaction forces:</strong> confirm electrical or hydraulic power, control channels and vehicle stability for every tool you plan to mount. A 20 kg payload figure is a starting allowance, not proof that any heavy hydraulic cutter will run stably without review.</li><li><strong>Crew and sea-state envelope:</strong> the manufacturer describes stable R-150 operation in sea state 4; confirm the test conditions, tether drag and vessel freeboard for your actual site.</li></ul>"
+    },
+    {
+      "id": "rfq-checklist",
+      "title": "What to include in a light work-class ROV RFQ",
+      "html": "<p>To receive comparable, itemised quotations rather than headline vehicle prices, send suppliers five core inputs (see our full <a href=\"/blog/rov-rfq-checklist/\">ROV RFQ checklist</a>):</p><ol><li><strong>Inspection or intervention deliverable:</strong> required defect size, sonar data format, sampling weight or tooling force.</li><li><strong>Site environment:</strong> working depth, maximum current at depth, water visibility and expected sea state.</li><li><strong>Vessel or quayside constraints:</strong> available crane/davit SWL, deck footprint, shore or generator power and crew size.</li><li><strong>Sensor and tool list:</strong> specific sonar, positioning, manipulator or cutting tools needed, with confirmation of in-water weight and trim.</li><li><strong>Delivery, spares and support:</strong> factory acceptance test (FAT) criteria, operator training, recommended spares and warranty scope.</li></ol><p>If you are comparing the R-150 against the R-45 or R-400 for an upcoming project, share your site conditions via <a href=\"/request-a-proposal/?model=r-150\">Request a technical proposal</a> for an itemised configuration review.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "question": "How much payload does a light work-class ROV carry?",
+      "answer": "Light work-class ROVs typically offer 15–30 kg of payload. For example, the R-150 lists a 20 kg brochure payload, enough for multi-sensor sonar and positioning packages or light manipulators, subject to in-water weight and trim verification."
+    },
+    {
+      "question": "Can a light work-class ROV run hydraulic cutting or grinding tools?",
+      "answer": "Light work-class vehicles are the entry point for light intervention, but high-pressure hydraulic breakers, grinders and cutters require a dedicated hydraulic power unit and enough thrust to absorb reaction forces. Confirm the specific tool-and-vehicle combination per project; heavier hydraulic tooling often calls for a 50 kg+ payload work-class ROV such as the R-400."
+    },
+    {
+      "question": "What launch equipment is needed for a 200 kg ROV?",
+      "answer": "A vehicle around 195–250 kg requires mechanical handling: a quayside or vessel crane, a davit in sheltered waters, or a compact A-frame / LARS for open-water splash-zone control."
+    },
+    {
+      "question": "When should I choose a light work-class ROV instead of an observation ROV?",
+      "answer": "Step up to a light work-class ROV when your sensor stack exceeds 8–10 kg, when you need to carry both sonar and a multi-function manipulator simultaneously, or when current and tether drag prevent a 20–45 kg observation ROV from holding position."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Manufacturer product information: R-150, R-45 and R-400 specifications",
+      "url": "",
+      "note": "Catalogue vehicle weight, depth rating, payload, thruster count and Yinggehai seabed-sampling project reference; confirm delivered version per quotation."
+    },
+    {
+      "title": "Manufacturer 2026 product introduction: ROV tools and manipulators",
+      "url": "",
+      "note": "Manipulator arm and intervention tool groups; vehicle compatibility confirmed per enquiry."
+    }
+  ],
+  "related_paths": [
+    "/equipment/r-150-light-work-class-rov/",
+    "/equipment/r-400-work-class-rov/",
+    "/equipment/rov-tools-accessories/",
+    "/blog/observation-class-vs-work-class-rov/"
+  ]
+}
