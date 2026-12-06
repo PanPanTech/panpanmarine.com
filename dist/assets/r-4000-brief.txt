@@ -1,5 +1,5 @@
 R-4000 — Starting selection brief
-Manufacturer: Boya Gongdao
+Supplier: PanPan Marine (panda@panpanmarine.com)
 
 A 3.3 t heavy work-class ROV rated to 3,000 m with a 200 kg payload and titanium-alloy frame, for deep-water engineering maintenance and resource exploration.
 
@@ -13,4 +13,4 @@ Power: External tethered supply
 
 Configuration note: The manufacturer describes a titanium-alloy frame, composite pressure-resistant buoyancy and a high-power electric drive. A 3,000 m rating is not full ocean depth, and the 6,000 m option is offered as custom development rather than an existing delivery. Heavy systems are quoted per project.
 
-Confirm current specifications and delivered scope with the manufacturer before purchase.
+Confirm current specifications and delivered scope before purchase.

@@ -1,5 +1,5 @@
 R-20 / R-20Li — Starting selection brief
-Manufacturer: Boya Gongdao
+Supplier: PanPan Marine (panda@panpanmarine.com)
 
 A compact 16 kg observation ROV with a tethered power supply (R-20) or an internal lithium battery (R-20Li), for fast visual checks where vehicle size and handling matter.
 
@@ -14,4 +14,4 @@ Power · R-20Li: Internal lithium battery; brochure 2–5 h
 
 Configuration note: Sonar and a single-function gripper are optional items purchased separately. The brochure lists 2–5 hours of R-20Li battery operation; actual runtime depends on load, current and installed equipment. Battery shipment follows the dangerous-goods rules that apply to the supplied battery.
 
-Confirm current specifications and delivered scope with the manufacturer before purchase.
+Confirm current specifications and delivered scope before purchase.

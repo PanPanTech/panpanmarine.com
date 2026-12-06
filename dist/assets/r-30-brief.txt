@@ -1,5 +1,5 @@
 R-30 — Starting selection brief
-Manufacturer: Boya Gongdao
+Supplier: PanPan Marine (panda@panpanmarine.com)
 
 A tethered inspection ROV for visual assessment of submerged structures, with payload and sensor selection matched to the task.
 
@@ -13,4 +13,4 @@ Power: External tethered supply
 
 Configuration note: Sonar, positioning and task-specific tools require confirmation of compatibility, mounting, power and delivered configuration.
 
-Confirm current specifications and delivered scope with the manufacturer before purchase.
+Confirm current specifications and delivered scope before purchase.

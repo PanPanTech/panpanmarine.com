@@ -1,5 +1,5 @@
 USUG-Skaters — Starting selection brief
-Manufacturer: Boya Gongdao
+Supplier: PanPan Marine (panda@panpanmarine.com)
 
 A 4.5 m autonomous catamaran for bathymetry, hydraulic-structure inspection and hydrological monitoring, with modular payload bays and an optional ROV and docking station.
 
@@ -14,4 +14,4 @@ Cameras: Front and rear, up to 2560 × 1440
 
 Configuration note: The USUG-Wharf docking station (automatic charging and return), USUG-R-45 ROV and USUG-Center remote control centre are optional. The manufacturer designs the platform for routine unattended duty; unattended operation must comply with local waterway rules. The 155 + 100 kg payload is allocated between the payload bays according to the task, as advised by the manufacturer.
 
-Confirm current specifications and delivered scope with the manufacturer before purchase.
+Confirm current specifications and delivered scope before purchase.

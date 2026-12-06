@@ -240,7 +240,7 @@
   {
     "path": "/about/manufacturer-capabilities/",
     "title": "Manufacturer Capabilities",
-    "description": "Boya Gongdao engineering team, research port, survey vessel and operating record behind the PanPan Marine equipment range.",
+    "description": "Engineering team, research port, survey vessel and operating record behind the PanPan Marine equipment range.",
     "noindex": false,
     "lastmod": "2026-12-06"
   },
@@ -305,14 +305,14 @@
     "title": "Underwater Robotics Blog & Buying Guides",
     "description": "Buying guides for industrial inspection ROVs, flooded tunnel inspection, underwater cleaning and dredging systems.",
     "noindex": false,
-    "lastmod": "2026-11-24"
+    "lastmod": "2026-12-06"
   },
   {
     "path": "/blog/topics/equipment-selection/",
     "title": "Equipment selection Buying Guides",
     "description": "Compare inspection tasks, sensing, payloads and the complete field system before requesting a quotation.",
     "noindex": false,
-    "lastmod": "2026-11-24"
+    "lastmod": "2026-12-06"
   },
   {
     "path": "/blog/topics/tunnel-inspection/",
@@ -341,6 +341,13 @@
     "description": "Specify unmanned surface vessels for floating-debris collection and bathymetric survey, including shore facilities and local approvals.",
     "noindex": false,
     "lastmod": "2026-11-06"
+  },
+  {
+    "path": "/blog/light-work-class-rov-guide/",
+    "title": "Light Work-Class ROV Buyer\u2019s Guide: Specs & Sizing",
+    "description": "When to choose a light work-class ROV (150\u2013300 kg, ~20 kg payload) over an observation or full work-class system, with R-150 comparison and RFQ checks.",
+    "noindex": false,
+    "lastmod": "2026-12-06"
   },
   {
     "path": "/blog/importing-underwater-rov-compliance/",

@@ -1,5 +1,5 @@
 USOL10 — Starting selection brief
-Manufacturer: Boya Gongdao
+Supplier: PanPan Marine (panda@panpanmarine.com)
 
 An 11 m unmanned observation vessel for coastal and offshore monitoring, carrying multibeam, ADCP, CTD and water samplers, with an optional two-person manual mode.
 
@@ -14,4 +14,4 @@ Weather sensors: Optional weather station
 
 Configuration note: The manufacturer describes closed-loop operation from mission planning to data return, sea-state tolerance and multi-payload observation. A manual mode allows two crew on board. Communication, payload and operating mode are configured per project.
 
-Confirm current specifications and delivered scope with the manufacturer before purchase.
+Confirm current specifications and delivered scope before purchase.

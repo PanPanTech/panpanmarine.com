@@ -1,6 +1,6 @@
 # PanPan Marine
 
-> PanPan Marine (operated by Guangzhou PanPanTech Co., Ltd., Guangzhou, China) supplies underwater inspection and work-class ROVs, crawler inspection robots, long-distance tunnel inspection ROVs, underwater cleaning and dredging robots, unmanned surface vessels and ocean observation equipment for dams, hydropower tunnels, intakes, sumps, ports, offshore wind and coastal waters. Equipment is manufactured by Boya Gongdao (ROBOOCEAN). Contact: panda@panpantechnology.com.
+> PanPan Marine (operated by Guangzhou PanPanTech Co., Ltd., Guangzhou, China) supplies underwater inspection and work-class ROVs, crawler inspection robots, long-distance tunnel inspection ROVs, underwater cleaning and dredging robots, unmanned surface vessels and ocean observation equipment for dams, hydropower tunnels, intakes, sumps, ports, offshore wind and coastal waters. Contact: panda@panpanmarine.com.
 
 Key facts:
 - Figures are manufacturer figures and are confirmed for the supplied version in each quotation.
@@ -44,6 +44,7 @@ Key facts:
 - [Autonomous surface cleaning at a fishing port in China](https://www.panpanmarine.com/case-studies/fishing-port-surface-cleaning/): The supplied manufacturer brochure describes routine surface cleaning by an S-Cleaner vessel at the Yazhou central fishing port in Sanya, China.
 
 ## Buying guides
+- [Light Work-Class ROV Buyer’s Guide: Specs & Sizing](https://www.panpanmarine.com/blog/light-work-class-rov-guide/): A light work-class ROV bridges the gap between compact observation ROVs (15–50 kg) and heavy hydraulic work-class systems (500 kg to several tonnes). Typically weighing around 150–300 kg with 15–30 kg of payload and electric vector thrusters, it carries multi-sensor survey packages, sonar and light manipulators while deploying from smaller workboats or quayside cranes. Choose it when an observation ROV lacks payload or station-keeping thrust, but a full 500 kg+ work-class spread would add unnecessary vessel and crew cost.
 - [Importing an Underwater ROV: Compliance & Customs Guide](https://www.panpanmarine.com/blog/importing-underwater-rov-compliance/): Before importing an ROV or unmanned vessel, confirm which product rules apply in your country (for example CE marking in the EU or FCC rules for radio devices in the US), whether any radio links need local approval, how lithium batteries will be shipped, how the equipment is classified for customs and which documents must travel with it. Requirements depend on the configuration and the market, so check them per project and agree in the contract who provides each document.
 - [What to Include in an ROV Request for Quotation](https://www.panpanmarine.com/blog/rov-rfq-checklist/): A good ROV request for quotation describes the task and the result you need, the site conditions, the system scope you expect, delivery and acceptance requirements, and the training and support you need. With those inputs, suppliers can configure a suitable system and you can compare quotations line by line.
 - [Inspection ROV Total Cost of Ownership: Full Breakdown](https://www.panpanmarine.com/blog/inspection-rov-total-cost-of-ownership/): The cost of owning an inspection ROV includes the vehicle and control system, the options and sensors needed for your work, spares, training, routine maintenance and repairs, transport and import, and the cost of downtime when the system is out of service. Two quotations with similar vehicle prices can differ widely once these are included. Compare complete systems over the years you expect to use them, and ask each supplier for the same breakdown.
@@ -72,4 +73,4 @@ Key facts:
 - [About](https://www.panpanmarine.com/about/): PanPan Marine is a brand of Guangzhou PanPanTech Co., Ltd., focused on equipment selection, quotation and manufacturer coordination for international projects.
 - [Request a technical proposal](https://www.panpanmarine.com/request-a-proposal/)
 - [Training, spares & support](https://www.panpanmarine.com/support/)
-- Email: panda@panpantechnology.com
+- Email: panda@panpanmarine.com

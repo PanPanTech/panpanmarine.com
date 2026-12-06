@@ -1,5 +1,5 @@
 {
-  "status": "draft",
+  "status": "published",
   "slug": "light-work-class-rov-guide",
   "title": "Light Work-Class ROV Buyer’s Guide: Specs & Sizing",
   "description": "When to choose a light work-class ROV (150–300 kg, ~20 kg payload) over an observation or full work-class system, with R-150 comparison and RFQ checks.",
@@ -14,8 +14,8 @@
   "answer": "A light work-class ROV bridges the gap between compact observation ROVs (15–50 kg) and heavy hydraulic work-class systems (500 kg to several tonnes). Typically weighing around 150–300 kg with 15–30 kg of payload and electric vector thrusters, it carries multi-sensor survey packages, sonar and light manipulators while deploying from smaller workboats or quayside cranes. Choose it when an observation ROV lacks payload or station-keeping thrust, but a full 500 kg+ work-class spread would add unnecessary vessel and crew cost.",
   "image": "r-150.png",
   "alt": "R-150 light work-class ROV with eight thrusters and modular sensor frame, manufacturer rendering",
-  "published_at": "2026-12-10",
-  "updated_at": "2026-12-10",
+  "published_at": "2026-12-06",
+  "updated_at": "2026-12-06",
   "sections": [
     {
       "id": "what-defines-light-work-class",

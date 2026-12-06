@@ -1,5 +1,5 @@
 A-30 — Starting selection brief
-Manufacturer: Boya Gongdao
+Supplier: PanPan Marine (panda@panpanmarine.com)
 
 A 35 kg crawler inspection robot that swims, rolls onto a wall and crawls along it, for close inspection of tanks, pools, pipes and structure surfaces to 100 m.
 
@@ -13,4 +13,4 @@ Power: External tethered supply
 
 Configuration note: The manufacturer designs the A-30 for one-person deployment and lists compatibility with a line-tracking system. The 3 kgf payload is expressed as a force; confirm how it was measured. NDT probes, their certification and the inspection procedure are specified per project.
 
-Confirm current specifications and delivered scope with the manufacturer before purchase.
+Confirm current specifications and delivered scope before purchase.

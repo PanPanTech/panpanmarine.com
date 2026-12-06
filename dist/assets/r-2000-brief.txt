@@ -1,5 +1,5 @@
 R-2000 — Starting selection brief
-Manufacturer: Boya Gongdao
+Supplier: PanPan Marine (panda@panpanmarine.com)
 
 A 2.2 t heavy work-class ROV rated to 1,000 m, supplied with a tether management system and shore control for subsea engineering, survey and recovery tasks.
 
@@ -13,4 +13,4 @@ Power: External tethered supply
 
 Configuration note: The system comprises the vehicle, umbilical management, a tether management system (TMS) and shore control. Heavy systems are quoted per project; the delivered scope and acceptance tests are confirmed item by item.
 
-Confirm current specifications and delivered scope with the manufacturer before purchase.
+Confirm current specifications and delivered scope before purchase.

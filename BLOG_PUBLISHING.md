@@ -54,7 +54,7 @@ GSC 显示 work-class / observation-class ROV、ROV 机械手与工具、水下�
 
 | 计划日期 | slug（暂定） | 核心关键词 | 导向页面 | 发布前需要的资料 |
 |---|---|---|---|---|
-| 2026-12-10（已起草 draft） | light-work-class-rov-guide | light work class rov | R-150、R-400、工具页 | 核实 R-150 完整配置与可挂载工具清单后改 published |
+| 2026-12-06（已发布） | light-work-class-rov-guide | light work class rov | R-150、R-400、工具页 | 已核实站内规格并发布 |
 | 2026-12-12 | rov-manipulator-arm-selection | rov manipulator / 5 function manipulator | /equipment/rov-tools-accessories/、R-150 | 各 F-ARM 型号重量、水中重量、负载、接口 |
 | 2026-12-15 | rov-mooring-chain-inspection-guide | rov mooring inspection / rov mooring chain inspection | R-45、R-150 | 系泊链检测传感器、测厚/尺寸核验方式（2026-12 GSC 新增 131 曝光） |
 | 2026-12-17 | r30-vs-r45-inspection-rov | R30 vs R45 inspection ROV | R-30、R-45 | 同一日期的两型配置表 |
