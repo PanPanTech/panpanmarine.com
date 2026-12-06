@@ -1,5 +1,5 @@
 R-45 — Starting selection brief
-Manufacturer: Boya Gongdao
+Supplier: PanPan Marine (panda@panpanmarine.com)
 
 A tethered inspection platform with a higher brochure payload than the R-30, for projects needing additional sensing or tooling.
 
@@ -13,4 +13,4 @@ Power: External tethered supply
 
 Configuration note: A payload allowance is not an assurance that any sensor will integrate. Confirm the specific sensor model, interfaces and tested setup.
 
-Confirm current specifications and delivered scope with the manufacturer before purchase.
+Confirm current specifications and delivered scope before purchase.

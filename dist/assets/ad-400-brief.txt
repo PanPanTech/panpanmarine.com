@@ -1,5 +1,5 @@
 AD-400 — Starting selection brief
-Manufacturer: Boya Gongdao
+Supplier: PanPan Marine (panda@panpanmarine.com)
 
 A specialist platform for long-distance inspection of flooded water tunnels, combining a tethered vehicle with project-specific sensing and tether management.
 
@@ -11,6 +11,6 @@ Forward camera: 4K
 Rear camera: 1080p
 Power: External tethered supply
 
-Configuration note: The official website states a maximum operation distance of 5 km; the supplied brochure lists 5.5 km. The deliverable range must be confirmed against the supplied version and project conditions.
+Configuration note: The official website states a maximum operation distance of 5 km; the supplied brochure lists 5.5 km. Deliverable range depends on the supplied vehicle version, tunnel bends, flow and tether configuration, and must be confirmed per project. Sonar, positioning instruments, winch/reel hardware and recovery equipment are configured as part of the complete system rather than assumed in the base vehicle.
 
-Confirm current specifications and delivered scope with the manufacturer before purchase.
+Confirm current specifications and delivered scope before purchase.

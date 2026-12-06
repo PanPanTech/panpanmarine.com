@@ -1,5 +1,5 @@
 AD-100 — Starting selection brief
-Manufacturer: Boya Gongdao
+Supplier: PanPan Marine (panda@panpanmarine.com)
 
 A remotely operated platform described in the manufacturer brochure for underwater sump dredging, with suction, conveyance and treatment selected together.
 
@@ -12,4 +12,4 @@ Brochure separation capacity: 5 m³/h; treatment unit only
 
 Configuration note: The 5 m³/h figure relates to the supporting mud-water separation equipment. It is not a verified net sediment-removal rate. Confirm performance with representative sediment and the full pump-and-pipe system.
 
-Confirm current specifications and delivered scope with the manufacturer before purchase.
+Confirm current specifications and delivered scope before purchase.

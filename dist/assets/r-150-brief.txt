@@ -1,5 +1,5 @@
 R-150 — Starting selection brief
-Manufacturer: Boya Gongdao
+Supplier: PanPan Marine (panda@panpanmarine.com)
 
 A 195 kg light work-class ROV rated to 500 m, with a 20 kg payload and modular interfaces for sensors and tools on offshore and hydraulic-structure tasks.
 
@@ -13,4 +13,4 @@ Power: External tethered supply
 
 Configuration note: The manufacturer describes stable operation in sea state 4 and modular tool interfaces; confirm the test conditions and the specific tools offered for the supplied version. Sonar is an optional item purchased separately. The complete system includes the tether management system, control station and power supply.
 
-Confirm current specifications and delivered scope with the manufacturer before purchase.
+Confirm current specifications and delivered scope before purchase.

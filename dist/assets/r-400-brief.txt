@@ -1,5 +1,5 @@
 R-400 — Starting selection brief
-Manufacturer: Boya Gongdao
+Supplier: PanPan Marine (panda@panpanmarine.com)
 
 A 520 kg work-class ROV rated to 800 m, with a 50 kg payload and 12 thrusters for offshore wind foundations, subsea cables and hydropower tasks.
 
@@ -14,4 +14,4 @@ Power: External tethered supply, shore power unit
 
 Configuration note: Sonar and five- or seven-function manipulators are optional items purchased separately. The manufacturer describes modest support-vessel requirements; confirm the vessel, launch system and complete-system footprint for each project.
 
-Confirm current specifications and delivered scope with the manufacturer before purchase.
+Confirm current specifications and delivered scope before purchase.

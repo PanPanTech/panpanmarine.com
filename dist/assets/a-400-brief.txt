@@ -1,5 +1,5 @@
 A-400 — Starting selection brief
-Manufacturer: Boya Gongdao
+Supplier: PanPan Marine (panda@panpanmarine.com)
 
 A 400 kg tracked underwater robot that switches between swimming and crawling on submerged structures, for dam, intake and hydropower inspection to 300 m.
 
@@ -13,4 +13,4 @@ Power: External tethered supply
 
 Configuration note: Sonar and a manipulator are optional items purchased separately. The manufacturer describes logged inspection data for comparing surveys over time; request sample data before relying on it for asset reporting. Launch and recovery of a 400 kg vehicle needs lifting equipment and a planned access point.
 
-Confirm current specifications and delivered scope with the manufacturer before purchase.
+Confirm current specifications and delivered scope before purchase.

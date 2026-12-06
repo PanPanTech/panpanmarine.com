@@ -1,5 +1,5 @@
 S-Cleaner — Starting selection brief
-Manufacturer: Boya Gongdao
+Supplier: PanPan Marine (panda@panpanmarine.com)
 
 A 2 m, 270 kg autonomous catamaran that detects and collects floating debris in harbours, reservoirs, rivers and scenic waters, using lidar and cameras to avoid obstacles.
 
@@ -14,4 +14,4 @@ Endurance: ≈ 10.5 h at 0.65 m/s (≈ 25.8 km)
 
 Configuration note: The portable control terminal (S-RTU) is standard; the S-Wharf docking station and S-Center remote control centre are optional. Interfaces are reserved for side-scan sonar, multi-parameter water-quality sensors, multibeam bathymetry and ADCP; confirm the specific sensors offered. Figures follow the manufacturer’s 2026 product introduction; an earlier brochure lists different speed and endurance.
 
-Confirm current specifications and delivered scope with the manufacturer before purchase.
+Confirm current specifications and delivered scope before purchase.

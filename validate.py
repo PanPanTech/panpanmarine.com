@@ -38,7 +38,7 @@ for r in routes:
  if not p.meta.get('description'):errors.append(f'{path}: missing description')
  for im in p.images:
   if not im.get('alt'):errors.append(f'{path}: missing image alt')
- if re.search(r'boyagongdao|roboocean\.com|robosea',html,re.I):errors.append(f'{path}: links or refers to the manufacturer website')
+ if re.search(r'boya\s*gongdao|boyagongdao|roboocean|robosea',html,re.I):errors.append(f'{path}: mentions manufacturer name or website')
  for ref in p.refs:
   u=urlparse(ref)
   if u.scheme or u.netloc:continue
@@ -65,6 +65,9 @@ for post in posts:
  assert all(f'id="{section["id"]}"' in html and f'href="#{section["id"]}"' in html for section in post['sections'])
 for f in ['llms.txt','assets/logo.png','assets/fonts/manrope-latin-800-normal.woff2']:
  if not (DIST/f).is_file():errors.append(f'missing {f}')
+for txt_file in [DIST/'llms.txt', DIST/'blog/feed.xml', *sorted((DIST/'assets').glob('*-brief.txt'))]:
+ if txt_file.is_file() and re.search(r'boya\s*gongdao|boyagongdao|roboocean|robosea',txt_file.read_text(encoding='utf-8'),re.I):
+  errors.append(f'{txt_file.relative_to(DIST)}: mentions manufacturer name or website')
 for r in routes:
  if r['path'].startswith('/equipment/') and r['path'].count('/')==3 and r['path']!='/equipment/rov-tools-accessories/':
   if '"@type": "Product"' not in (DIST/r['path'].strip('/')/'index.html').read_text(encoding='utf-8'):errors.append(f"{r['path']}: missing Product schema")

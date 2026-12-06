@@ -8,7 +8,7 @@
 
 ## 品牌事实（所有页面、JSON-LD、llms.txt 必须一致；来源 `config.json`）
 - 品牌：PanPan Marine；运营主体：Guangzhou PanPanTech Co., Ltd.
-- 询盘邮箱：panda@panpantechnology.com；电话：未公开（`contact_phone` 为空）— TODO：是否公开电话/WhatsApp（分支 `cursor/update-public-contact-3d3b` 有未合并的联系方式改动，需人工确认）
+- 询盘邮箱：panda@panpanmarine.com；电话：未公开（`contact_phone` 为空）。
 - `authorization_verified: false`：在授权文件核实前，不得写“authorized distributor / exclusive”。
 - **不宣称**：独家代理、未核实的 CE 认证、海外维修中心、保证交期/保证性能。制造商案例不能写成 PanPan Marine 自己交付的项目。
 - 无人船标注“出口需审批（export subject to approval）”。
@@ -17,7 +17,7 @@
 - 不确定的事实（价格、认证、交期、案例）不要编造，留 TODO 让人工确认。
 
 ## 外链红线（validate.py 会校验，违反即构建失败）
-- **禁止**链接或提及制造商网站/联系方式（boyagongdao、roboocean.com、robosea 等）。引用厂家资料只写文字来源，`url` 留空；需要链接时指向站内产品页/案例页。
+- **禁止**链接或提及制造商网站、联系方式以及制造商名称（Boya Gongdao / boyagongdao / ROBOOCEAN / robosea 等，含 `llms.txt`、JSON-LD、产品 brief 与博客）。引用厂家资料只写泛称文字来源（如 "Manufacturer product information"），`url` 留空；需要链接时指向站内产品页/案例页。
 
 ## 关键词策略
 依据 GSC 2026-08-24 ~ 11-23（3 个月：8 点击 / 2,030 曝光 / CTR 0.4% / 平均排名 38）。
