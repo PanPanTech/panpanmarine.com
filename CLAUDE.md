@@ -13,11 +13,11 @@
 - **不宣称**：独家代理、未核实的 CE 认证、海外维修中心、保证交期/保证性能。制造商案例不能写成 PanPan Marine 自己交付的项目。
 - 无人船标注“出口需审批（export subject to approval）”。
 - 已知资料差异要保留说明：R-30/R-45 图片与参数可能对应不同版本；AD-400 官网 5 km vs 手册 5.5 km；AD-100 的 5 m³/h 指配套分离系统，不是机器人清淤效率。
-- 产品线（19 个型号）：R-20 / R-30 / R-45 检测 ROV，AD-400 隧洞检测 ROV，R-150 / R-400 / R-2000 / R-4000 作业级 ROV，A-30 / A-400 爬行检测机器人，A-80 清洗机器人，AD-100 清淤机器人，USUG Skaters 测量船、S-Cleaner / M-Cleaner 水面清洁船、USOL10 观测船、USTL15 运输船，HY-FB-GX01 光学浮标、GL-1300 水下滑翔机，外加 ROV 工具配件页。
+- 产品线（20 个型号）：R-20 / R-30 / R-45 检测 ROV，AD-400 隧洞检测 ROV，R-150 / R-400 / R-2000 / R-4000 作业级 ROV，A-30 / A-400 爬行检测机器人，A-80 清洗机器人，AD-100 清淤机器人，USUG Skaters 测量船、C-Cleaner / S-Cleaner / M-Cleaner 水面清洁船、USOL10 观测船、USTL15 运输船，HY-FB-GX01 光学浮标、GL-1300 水下滑翔机，外加 ROV 工具配件页。
 - 不确定的事实（价格、认证、交期、案例）不要编造，留 TODO 让人工确认。
 
 ## 外链红线（validate.py 会校验，违反即构建失败）
-- **禁止**链接或提及制造商网站、联系方式以及制造商名称（Boya Gongdao / boyagongdao / ROBOOCEAN / robosea 等，含 `llms.txt`、JSON-LD、产品 brief 与博客）。引用厂家资料只写泛称文字来源（如 "Manufacturer product information"），`url` 留空；需要链接时指向站内产品页/案例页。
+- **禁止**链接或提及制造商网站、联系方式以及制造商名称/原厂型号（Boya Gongdao / boyagongdao / ROBOOCEAN / robosea / Chengfeng / chinacfkj / WD350 等，含 `llms.txt`、JSON-LD、产品 brief 与博客）。引用厂家资料只写泛称文字来源（如 "Manufacturer product information"），`url` 留空；需要链接时指向站内产品页/案例页。
 
 ## 关键词策略
 依据 GSC 2026-08-24 ~ 11-23（3 个月：8 点击 / 2,030 曝光 / CTR 0.4% / 平均排名 38）。
