@@ -1,0 +1,17 @@
+C-Cleaner — Starting selection brief
+Supplier: PanPan Marine (panda@panpanmarine.com)
+
+A lightweight 155 kg foldable autonomous water cleaning boat with LiDAR obstacle avoidance and a 200 L / 50 kg hopper for urban rivers, canals, scenic lakes, parks and marinas.
+
+Weight: 155 kg
+Deployed dimensions: 2.95 × 1.73 × 0.92 m
+Folded dimensions: 2.10 × 1.23 × 0.92 m
+Shipping crate: 2.20 × 1.35 × 1.00 m
+Debris capacity: 50 kg / 200 L (0.2 m³)
+Working speed: 0.8–1.0 m/s (max 2.2 m/s)
+Endurance: 6–8 h (eco cruise)
+Protection & link: IP65; 2.4 GHz & 4G LTE
+
+Configuration note: Standard modes cover remote control, autonomous cruising and LiDAR obstacle avoidance with live HD video over 4G LTE. Optional modules include water-quality sensors, a water sampler and a depth sounder. Minimum draught, wind/wave rating, auto-charging and full-load detection options are confirmed per enquiry. Brochure figures list a 0.87 ha/h (8,700 m²/h) cleaning rate and 5.3–8.0 ha routine maintenance; confirm the swept-width and test basis for your site.
+
+Confirm current specifications and delivered scope before purchase.
